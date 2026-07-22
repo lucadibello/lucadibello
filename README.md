@@ -1,6 +1,6 @@
 # Luca Di Bello
 
-MSc Computer Science student (USI & EPFL) and Software Engineer. I specialize in distributed systems, security, and backend infrastructure — with a research focus on confidential computing. I enjoy building systems that are scalable, efficient, and trustworthy, even under adversarial conditions.
+MSc Computer Science graduate (specializing in [Computer Systems](https://www.usi.ch/en/education/master/informatics/structure-and-contents/computer-systems) at [USI](https://www.usi.ch/it) & [EPFL](https://www.epfl.ch/en/)) and Software Engineer. I am passionate about privacy-enhancing technologies, confidential computing, and distributed systems — building systems that are scalable, efficient, and trustworthy, even under adversarial conditions.
 
 ## What I work on
 

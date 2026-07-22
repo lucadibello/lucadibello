@@ -96,7 +96,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
             <code className="font-mono inline-block text-sm bg-mint-cream px-[0.2em] rounded-sm text-black">
               Software Engineer
             </code>{" "}
-            completing my{" "}
+            who graduated with a{" "}
             <a
               href="https://www.usi.ch/en/education/master/informatics"
               target="_blank"
@@ -107,7 +107,18 @@ export default function Home({ loaderData }: Route.ComponentProps) {
                 Master of Science in Informatics
               </code>
             </a>{" "}
-            at USI, specializing in{" "}
+            at{" "}
+            <a
+              href="https://www.usi.ch/it"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group"
+            >
+              <code className="font-mono inline-block text-sm bg-mint-cream px-[0.2em] rounded-sm text-black group-hover:underline">
+                USI
+              </code>
+            </a>
+            , specializing in{" "}
             <a
               href="https://www.usi.ch/en/education/master/informatics/structure-and-contents/computer-systems"
               target="_blank"
@@ -118,7 +129,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
                 Computer Systems
               </code>
             </a>
-            {" , "}with a visiting semester at{" "}
+            , with a visiting semester at{" "}
             <a
               href="https://www.epfl.ch/en/"
               target="_blank"
@@ -132,13 +143,20 @@ export default function Home({ loaderData }: Route.ComponentProps) {
             focused on cybersecurity and machine learning.
           </p>
           <p className="text-white text-lg font-bold">
-            My research centers on{" "}
+            I am passionate about{" "}
+            <code className="font-mono inline-block text-sm bg-mint-cream px-[0.2em] rounded-sm text-black">
+              Privacy-Enhancing Technologies
+            </code>
+            {", "}
             <code className="font-mono inline-block text-sm bg-mint-cream px-[0.2em] rounded-sm text-black">
               Confidential Computing
+            </code>
+            {", and "}
+            <code className="font-mono inline-block text-sm bg-mint-cream px-[0.2em] rounded-sm text-black">
+              Distributed Systems
             </code>{" "}
-            in Big Data infrastructure &mdash; building systems that are
-            scalable, efficient, and trustworthy even under adversarial
-            conditions.
+            &mdash; building systems that are scalable, efficient, and
+            trustworthy even under adversarial conditions.
           </p>
           <p className="text-white text-lg font-bold">
             From a young age, I&apos;ve been passionate about computer science
