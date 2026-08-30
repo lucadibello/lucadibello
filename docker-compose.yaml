@@ -1,14 +1,10 @@
 # Docker compose file for running the application
-networks:
-  default:
-    external:
-      name: lucadibello-website-network
-
-version: '3'
 services:
   website:
     container_name: lucadibello-website
-    image: lucadibello/website:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
     env_file: .env
     ports:
       - "80:3000"
