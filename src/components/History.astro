@@ -21,19 +21,23 @@ const { entries } = Astro.props;
         </p>
         {body && <p class="mt-1 text-sm text-muted-foreground">{body}</p>}
         {thesis && (
-          <div class="mt-3 border-l-2 pl-4 text-sm text-muted-foreground">
-            <div>
-              Thesis:{" "}
-              <a class="link text-foreground" href={thesis.href}>{thesis.title}</a>{" "}
-              <InfoPopover id={`thesis-${index}`} label={`About the ${title} thesis`}>
+          <dl class="mt-3 grid grid-cols-[5.5rem_minmax(0,1fr)] gap-y-1 border-l-2 pl-4 text-sm text-muted-foreground">
+            <dt>Thesis</dt>
+            <dd>
+              <a class="link text-foreground" href={thesis.href}>{thesis.title}</a>&nbsp;<InfoPopover
+                id={`thesis-${index}`}
+                label={`About the ${title} thesis`}
+              >
                 <p>{thesis.body}</p>
               </InfoPopover>
-            </div>
-            <p class="mt-1">
-              Supervised by {thesis.supervisors}. Code:{" "}
+            </dd>
+            <dt>Supervisors</dt>
+            <dd>{thesis.supervisors}</dd>
+            <dt>Code</dt>
+            <dd>
               <a class="link text-foreground" href={thesis.project.href}>{thesis.project.label}</a>
-            </p>
-          </div>
+            </dd>
+          </dl>
         )}
       </li>
     ))

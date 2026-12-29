@@ -10,7 +10,7 @@ const { id, label } = Astro.props;
 ---
 
 <info-popover>
-  <Button variant="ghost" size="icon-xs" popoverTarget={id} aria-label={label} className="align-middle">
+  <Button variant="ghost" size="icon-xs" popoverTarget={id} aria-label={label} className="relative -top-px -my-1 align-middle">
     <Info aria-hidden />
   </Button>
   <div
