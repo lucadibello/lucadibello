@@ -42,7 +42,7 @@ export function ProjectItem({ project, heading: Heading = "h3" }: { project: Pro
       </p>
       <div className="mt-1 flex flex-wrap justify-between gap-x-6 text-sm text-muted-foreground">
         <p>{project.stack.join(", ")}</p>
-        {project.created && project.updated && <Dates created={project.created} updated={project.updated} />}
+        <Dates created={project.created} updated={project.updated} />
       </div>
     </article>
   );

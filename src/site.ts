@@ -51,7 +51,7 @@ export const education: HistoryEntry[] = [
     thesis: {
       title: "Secure Differentially Private Stream Processing",
       href: thesisUrl,
-      body: "A framework for analyzing live data streams without exposing the people behind them. It runs the DP-SQLP differential privacy algorithm inside Intel SGX enclaves on Apache Storm, compiling only the privacy logic into the enclave to keep the trusted code small. It also brings Java 17 and multithreading to the Apache Teaclave SDK, and keeps parallel enclaves in step with a non-blocking ZooKeeper protocol.",
+      body: "A framework for analyzing live data streams without exposing the people behind them. It runs the DP-SQLP differential privacy algorithm inside Intel SGX enclaves on Apache Storm, compiling only the privacy logic into the enclave to keep the trusted code small. A non-blocking ZooKeeper protocol keeps parallel enclaves in step, and an extension to the Apache Teaclave Java SDK adds safe multithreading inside each one.",
       supervisors: "Prof. Patrick Eugster and Prof. Pavel Chuprikov",
       project: { label: "Confidential Storm", href: "https://github.com/lucadibello/confidential-storm" },
     },
@@ -95,10 +95,11 @@ export interface Spec {
 }
 
 export const toolbox: Spec[] = [
-  { label: "Languages", value: "Java, Python, Go, Rust, C, C++, TypeScript" },
-  { label: "Enclaves", value: "Intel SGX, Gramine, Apache Teaclave, Open Enclave" },
-  { label: "Infrastructure", value: "Docker, Traefik, Nginx, Keycloak" },
-  { label: "Environments", value: "Nix flakes, dev containers" },
+  { label: "Languages", value: "Python, Java, Go, Rust, TypeScript, C, C++" },
+  { label: "Frameworks", value: "React, Next.js, Spring, FastAPI" },
+  { label: "Databases", value: "PostgreSQL, Redis, Elasticsearch, MongoDB" },
+  { label: "Infrastructure", value: "Docker, dev containers, Nix flakes, Traefik, Keycloak" },
+  { label: "Security", value: "Intel SGX, fuzzing, zero-trust access" },
 ];
 
 export const setup: { title: string; id: string; rows: Spec[] }[] = [
@@ -106,7 +107,7 @@ export const setup: { title: string; id: string; rows: Spec[] }[] = [
     title: "Macs",
     id: "macs",
     rows: [
-      { label: "At home", value: "Mac mini" },
+      { label: "At home", value: "M1 Mac mini" },
       { label: "On the go", value: "16-inch MacBook Pro with an M2 chip" },
       {
         label: "System",
@@ -139,8 +140,8 @@ export const setup: { title: string; id: string; rows: Spec[] }[] = [
     rows: [
       {
         label: "Editors",
-        value: "Neovim with LazyVim, and Zed.",
-        link: { label: "See the Neovim config", href: "https://github.com/lucadibello/neovim" },
+        value: "Zed, and my own Neovim setup: it started from LazyVim and has grown a lot since.",
+        link: { label: "See the Neovim config", href: "https://github.com/lucadibello/nvim" },
       },
       { label: "Terminal", value: "Ghostty with tmux, or Rex" },
       { label: "Shell", value: "zsh with Starship" },

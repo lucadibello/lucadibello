@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { ProjectItem } from "@/components/project-item";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { areas } from "@/lib/areas";
+import { type Area, areas } from "@/lib/areas";
 import type { Project } from "@/lib/projects";
 
 const ALL = "All";
 
 const sorts = {
-  Newest: (a: Project, b: Project) => (b.created ?? "").localeCompare(a.created ?? ""),
+  Newest: (a: Project, b: Project) => b.created.localeCompare(a.created),
   "Most starred": (a: Project, b: Project) => b.stars - a.stars,
 };
 type Sort = keyof typeof sorts;
@@ -42,7 +42,7 @@ function Choice<T extends string>(props: {
 }
 
 export function ProjectBrowser({ projects }: { projects: Project[] }) {
-  const [area, setArea] = useState<(typeof areas)[number] | typeof ALL>(ALL);
+  const [area, setArea] = useState<Area | typeof ALL>(ALL);
   const [sort, setSort] = useState<Sort>("Newest");
   const visible = projects.filter((p) => area === ALL || p.area === area).sort(sorts[sort]);
 

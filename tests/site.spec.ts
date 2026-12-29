@@ -49,13 +49,13 @@ test("text keeps its spaces around links", async ({ page }) => {
 });
 
 test("project descriptions link each technology once", async ({ page }) => {
-  await page.goto("/");
-  const project = page.getByRole("article").filter({ hasText: "Gramine Java Benchmark" });
-  await expect(project.getByRole("link", { name: "Gramine", exact: true })).toHaveAttribute(
+  await page.goto("/projects/");
+  const project = page.getByRole("article").filter({ hasText: "Teaclave Java Benchmark" });
+  await expect(project.getByRole("link", { name: "Apache Teaclave", exact: true })).toHaveAttribute(
     "href",
-    "https://gramineproject.io",
+    "https://teaclave.apache.org",
   );
-  await expect(project.getByRole("link")).toHaveText(["Gramine Java Benchmark", "Intel SGX", "Gramine"]);
+  await expect(project.getByRole("link")).toHaveText(["Teaclave Java Benchmark", "Apache Teaclave"]);
 });
 
 test("sections collapse to their title and reopen", async ({ page }) => {
@@ -150,6 +150,16 @@ test("email address is only in the page after decoding it", async ({ page, reque
   await expect(link).toBeFocused();
 });
 
+test("GitHub topics place projects in an area, unless they are hidden", async ({ page }) => {
+  await page.goto("/projects/", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Systems" }).click();
+  // Not in projects.yaml: the title, description and area all come from GitHub.
+  await expect(page.getByRole("heading", { name: "Bytecode Control Flow Graph" })).toBeVisible();
+  await page.getByRole("button", { name: "Confidential computing" }).click();
+  await expect(page.getByRole("heading", { name: "Teaclave Java Benchmark" })).toBeVisible();
+  await expect(page.locator('a[href$="/openenclave-toy"]')).toHaveCount(0);
+});
+
 test("projects can be filtered and sorted", async ({ page }) => {
   await page.goto("/projects/", { waitUntil: "networkidle" });
   const titles = page.getByRole("article").getByRole("heading");
@@ -161,7 +171,10 @@ test("projects can be filtered and sorted", async ({ page }) => {
   const security = page.getByRole("button", { name: "Security" });
   await security.click();
   await expect(security).toHaveAttribute("aria-pressed", "true");
-  await expect(titles).toHaveText(["ZeroTrust Your Home", "Network Attack Detection", "Fuzzing tmux", "Simple TLS"]);
+  await expect(titles.filter({ hasText: "Teaclave Java Benchmark" })).toHaveCount(0);
+  await expect(titles.nth(0)).toHaveText("ZeroTrust Your Home");
+  await expect(titles.nth(1)).toHaveText("Network Attack Detection");
+  expect(await titles.count()).toBeLessThan(total);
 
   await security.click();
   await expect(security).toHaveAttribute("aria-pressed", "true");

@@ -1,392 +1,1192 @@
-{
-  "apache-storm-starter": {
-    "stars": 1,
-    "created": "2025-09-22",
-    "updated": "2025-11-13"
-  },
-  "attested-tls-server": {
-    "stars": 0,
-    "created": "2025-10-09",
-    "updated": "2025-10-13"
-  },
-  "AutoCloudTech": {
-    "stars": 0,
-    "created": "2019-07-04",
-    "updated": "2019-07-31"
-  },
-  "beer-search-engine": {
-    "stars": 6,
-    "created": "2023-10-18",
-    "updated": "2024-06-12"
-  },
-  "bytecode-control-flow-graph": {
-    "stars": 0,
-    "created": "2026-02-10",
-    "updated": "2026-02-10"
-  },
-  "bytecode-static-call-graph": {
-    "stars": 0,
-    "created": "2026-02-10",
-    "updated": "2026-02-10"
-  },
-  "ChiassoTV": {
-    "stars": 0,
-    "created": "2019-09-27",
-    "updated": "2020-04-07"
-  },
-  "ChiassoTV-Display": {
-    "stars": 0,
-    "created": "2020-02-09",
-    "updated": "2020-04-20"
-  },
-  "ChiassoTV-PWA": {
-    "stars": 0,
-    "created": "2020-06-02",
-    "updated": "2022-01-18"
-  },
-  "codebase-design-evaluation": {
-    "stars": 0,
-    "created": "2024-10-29",
-    "updated": "2024-11-04"
-  },
-  "concurrency-spin-model-checker": {
-    "stars": 0,
-    "created": "2024-04-29",
-    "updated": "2024-05-18"
-  },
-  "confidential-storm": {
-    "stars": 1,
-    "created": "2025-11-03",
-    "updated": "2026-11-22"
-  },
-  "covid-ticino": {
-    "stars": 0,
-    "created": "2023-11-19",
-    "updated": "2023-11-20"
-  },
-  "CPTMeetingRoomScheduler": {
-    "stars": 0,
-    "created": "2019-09-03",
-    "updated": "2021-06-22"
-  },
-  "design-pattern-analysis": {
-    "stars": 0,
-    "created": "2024-10-02",
-    "updated": "2024-11-04"
-  },
-  "distributed-web-crawler": {
-    "stars": 0,
-    "created": "2025-02-10",
-    "updated": "2025-08-22"
-  },
-  "dog-emotion-detection": {
-    "stars": 0,
-    "created": "2024-02-22",
-    "updated": "2024-02-22"
-  },
-  "dotfiles": {
-    "stars": 1,
-    "created": "2024-06-12",
-    "updated": "2025-12-02"
-  },
-  "DuxBack": {
-    "stars": 0,
-    "created": "2019-08-01",
-    "updated": "2019-08-01"
-  },
-  "epfl-beamer-template": {
-    "stars": 0,
-    "created": "2025-06-13",
-    "updated": "2025-06-13"
-  },
-  "FaceDetection": {
-    "stars": 2,
-    "created": "2019-06-03",
-    "updated": "2019-06-08"
-  },
-  "geographical-friendship-network": {
-    "stars": 2,
-    "created": "2023-10-27",
-    "updated": "2023-11-05"
-  },
-  "gramine-java-benchmark": {
-    "stars": 1,
-    "created": "2025-10-17",
-    "updated": "2025-11-03"
-  },
-  "ImageReader": {
-    "stars": 22,
-    "created": "2019-07-25",
-    "updated": "2023-05-01"
-  },
-  "in-house-greenhouse": {
-    "stars": 135,
-    "created": "2022-02-22",
-    "updated": "2023-10-26"
-  },
-  "it-salary-analysis": {
-    "stars": 13,
-    "created": "2022-11-23",
-    "updated": "2022-11-29"
-  },
-  "java-bytecode-analysis": {
-    "stars": 1,
-    "created": "2025-09-24",
-    "updated": "2025-09-25"
-  },
-  "latex-assignment-template": {
-    "stars": 0,
-    "created": "2024-03-18",
-    "updated": "2024-10-31"
-  },
-  "leetcode": {
-    "stars": 0,
-    "created": "2024-02-05",
-    "updated": "2026-06-22"
-  },
-  "libpcap-fuzzing": {
-    "stars": 2,
-    "created": "2025-04-14",
-    "updated": "2025-04-14"
-  },
-  "lucadibello": {
-    "stars": 0,
-    "created": "2021-08-05",
-    "updated": "2026-08-30"
-  },
-  "macos-zerotrust-lanmonitor": {
-    "stars": 0,
-    "created": "2024-02-22",
-    "updated": "2024-03-11"
-  },
-  "mandelbrot-mpi": {
-    "stars": 1,
-    "created": "2024-11-14",
-    "updated": "2024-11-14"
-  },
-  "mbp-hyprland": {
-    "stars": 0,
-    "created": "2025-12-11",
-    "updated": "2026-07-27"
-  },
-  "mbp-niri": {
-    "stars": 0,
-    "created": "2026-08-19",
-    "updated": "2026-08-21"
-  },
-  "micro-alarm-system": {
-    "stars": 1,
-    "created": "2021-12-22",
-    "updated": "2022-02-21"
-  },
-  "MindBricks": {
-    "stars": 1,
-    "created": "2026-01-22",
-    "updated": "2026-01-22"
-  },
-  "mininet-yaml": {
-    "stars": 18,
-    "created": "2024-04-02",
-    "updated": "2025-11-11"
-  },
-  "minum-refactoring": {
-    "stars": 0,
-    "created": "2024-11-22",
-    "updated": "2024-11-22"
-  },
-  "ml-framework-from-scratch": {
-    "stars": 0,
-    "created": "2024-11-28",
-    "updated": "2024-11-30"
-  },
-  "mmkp": {
-    "stars": 6,
-    "created": "2023-03-02",
-    "updated": "2023-05-20"
-  },
-  "movers-sat-problem": {
-    "stars": 0,
-    "created": "2024-05-06",
-    "updated": "2024-06-10"
-  },
-  "neovim": {
-    "stars": 0,
-    "created": "2024-03-05",
-    "updated": "2026-12-10"
-  },
-  "network-attack-detection": {
-    "stars": 14,
-    "created": "2023-03-24",
-    "updated": "2023-05-18"
-  },
-  "nextjs-customer-manager": {
-    "stars": 3,
-    "created": "2023-01-03",
-    "updated": "2023-02-03"
-  },
-  "nextjs-jwt-auth-boilerplate": {
-    "stars": 114,
-    "created": "2022-11-13",
-    "updated": "2023-10-25"
-  },
-  "nix-config": {
-    "stars": 2,
-    "created": "2025-12-05",
-    "updated": "2026-12-28"
-  },
-  "oe-java": {
-    "stars": 0,
-    "created": "2025-10-04",
-    "updated": "2025-10-10"
-  },
-  "opencode-container": {
-    "stars": 0,
-    "created": "2026-01-19",
-    "updated": "2026-01-19"
-  },
-  "openenclave-toy": {
-    "stars": 0,
-    "created": "2025-09-26",
-    "updated": "2025-10-10"
-  },
-  "p2p-chat": {
-    "stars": 0,
-    "created": "2024-10-28",
-    "updated": "2024-11-07"
-  },
-  "poc-teaclave-crash-isolate-svm": {
-    "stars": 0,
-    "created": "2025-11-14",
-    "updated": "2025-11-14"
-  },
-  "poc-teaclave-sgx-multithreading": {
-    "stars": 0,
-    "created": "2026-04-02",
-    "updated": "2026-04-20"
-  },
-  "poisson-pde-petsc": {
-    "stars": 1,
-    "created": "2025-10-10",
-    "updated": "2025-10-10"
-  },
-  "RimeSegateBot": {
-    "stars": 9,
-    "created": "2019-06-17",
-    "updated": "2023-05-22"
-  },
-  "RoadSense": {
-    "stars": 3,
-    "created": "2024-09-25",
-    "updated": "2024-12-22"
-  },
-  "rust-warmup": {
-    "stars": 0,
-    "created": "2024-11-16",
-    "updated": "2024-11-16"
-  },
-  "simple-tls": {
-    "stars": 0,
-    "created": "2024-05-25",
-    "updated": "2024-06-01"
-  },
-  "spring-graphql-keycloak-boilerplate": {
-    "stars": 1,
-    "created": "2023-03-03",
-    "updated": "2023-04-24"
-  },
-  "storm-nsc-classifier": {
-    "stars": 0,
-    "created": "2026-12-19",
-    "updated": "2026-12-19"
-  },
-  "SwissJobRightNow": {
-    "stars": 10,
-    "created": "2022-03-17",
-    "updated": "2024-12-22"
-  },
-  "tcp-congestion-analysis-tool": {
-    "stars": 2,
-    "created": "2024-03-18",
-    "updated": "2024-04-13"
-  },
-  "tdx-storm": {
-    "stars": 0,
-    "created": "2026-12-19",
-    "updated": "2026-12-19"
-  },
-  "teaclave-java-benchmark": {
-    "stars": 1,
-    "created": "2025-10-28",
-    "updated": "2025-11-06"
-  },
-  "tmux-fuzzing": {
-    "stars": 1,
-    "created": "2025-05-16",
-    "updated": "2025-05-16"
-  },
-  "ToiletSimulation": {
-    "stars": 0,
-    "created": "2018-12-28",
-    "updated": "2019-01-09"
-  },
-  "TorchioAntico": {
-    "stars": 0,
-    "created": "2020-09-08",
-    "updated": "2022-06-08"
-  },
-  "turing-machines": {
-    "stars": 0,
-    "created": "2024-03-25",
-    "updated": "2024-03-25"
-  },
-  "TuttiDealFinder": {
-    "stars": 0,
-    "created": "2019-03-16",
-    "updated": "2019-04-05"
-  },
-  "VehicleRegistrationPlateRecognizer": {
-    "stars": 0,
-    "created": "2019-08-11",
-    "updated": "2019-08-11"
-  },
-  "VirtualSafe": {
-    "stars": 3,
-    "created": "2019-04-22",
-    "updated": "2019-04-25"
-  },
-  "votechain": {
-    "stars": 0,
-    "created": "2024-11-25",
-    "updated": "2024-12-11"
-  },
-  "votechain-client": {
-    "stars": 0,
-    "created": "2024-11-27",
-    "updated": "2024-12-13"
-  },
-  "votechain-relay": {
-    "stars": 1,
-    "created": "2024-11-27",
-    "updated": "2024-12-17"
-  },
-  "WeaponizedPing": {
-    "stars": 3,
-    "created": "2022-05-25",
-    "updated": "2022-05-26"
-  },
-  "WeatherAdvancedForecast": {
-    "stars": 1,
-    "created": "2021-11-03",
-    "updated": "2021-11-08"
-  },
-  "wiremap-public": {
-    "stars": 0,
-    "created": "2023-06-20",
-    "updated": "2024-01-31"
-  },
-  "zerotrust-your-home": {
-    "stars": 193,
-    "created": "2023-05-24",
-    "updated": "2026-09-25"
+[
+  {
+    "name": "apache-storm-starter",
+    "description": "Everything you need to start hacking on Apache Storm: preconfigured devcontainer, Gradle build, and a running example out of the box.",
+    "language": "Java",
+    "topics": [
+      "apache-storm",
+      "gradle",
+      "java-21-lts",
+      "starter"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-09-22T15:02:18Z",
+    "pushed_at": "2025-11-13T00:20:11Z"
+  },
+  {
+    "name": "attested-tls-server",
+    "description": "Secure TLS server with integrated remote attestation (RA-TLS) using Open Enclave (Intel SGX & ARM TrustZone)",
+    "language": "Shell",
+    "topics": [
+      "arm-trustzone",
+      "confidential-computing",
+      "intel-sgx",
+      "openenclave",
+      "ra-tls",
+      "remote-attestation"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-10-09T21:02:37Z",
+    "pushed_at": "2025-10-13T08:26:48Z"
+  },
+  {
+    "name": "AutoCloudTech",
+    "description": "AutoCloudTech official website",
+    "language": "JavaScript",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2019-07-04T07:50:39Z",
+    "pushed_at": "2019-07-31T10:25:17Z"
+  },
+  {
+    "name": "beer-search-engine",
+    "description": "🍺 An intuitive beer search engine leveraging PyTerrier and FastAPI, with a user-friendly web interface powered by NextJS and React.js",
+    "language": "TypeScript",
+    "topics": [
+      "bun",
+      "information-retrieval",
+      "nextjs",
+      "search-engine",
+      "terrier",
+      "webscraping"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 6,
+    "created_at": "2023-10-18T10:35:28Z",
+    "pushed_at": "2024-06-12T16:28:34Z"
+  },
+  {
+    "name": "bytecode-control-flow-graph",
+    "description": "Java bytecode analyzer and control flow graph generator with Graphviz DOT visualization",
+    "language": "Java",
+    "topics": [
+      "bytecode-parser",
+      "control-flow-graph",
+      "decompiler",
+      "java"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-02-10T21:39:06Z",
+    "pushed_at": "2026-02-10T22:39:28Z"
+  },
+  {
+    "name": "bytecode-static-call-graph",
+    "description": "Java static call graph generator using Class Hierarchy Analysis (CHA) on bytecode, with Graphviz DOT visualization.",
+    "language": "Java",
+    "topics": [
+      "bytecode",
+      "call-graph-analysis",
+      "class-hierarchy-analysis",
+      "graphviz-dot",
+      "java"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-02-10T22:36:09Z",
+    "pushed_at": "2026-02-10T22:36:25Z"
+  },
+  {
+    "name": "ChiassoTV",
+    "description": "Official ChiassoTV.ch website",
+    "language": "JavaScript",
+    "topics": [
+      "admin-panel",
+      "api",
+      "chiassotv",
+      "dynamic",
+      "web",
+      "webtv"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2019-09-27T17:24:42Z",
+    "pushed_at": "2020-04-07T13:14:42Z"
+  },
+  {
+    "name": "ChiassoTV-Display",
+    "description": "Remote-controlled advertisement screen created using Rasperry-PI + ChiassoTv.ch APIs",
+    "language": "JavaScript",
+    "topics": [
+      "ajax",
+      "api-rest",
+      "async",
+      "js",
+      "raspberry-pi",
+      "screen"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2020-02-09T17:56:09Z",
+    "pushed_at": "2020-04-20T07:48:56Z"
+  },
+  {
+    "name": "ChiassoTV-PWA",
+    "description": "ChiassoTV.ch PWA (with Express.js and Vue CLI 4.4.6)",
+    "language": "Vue",
+    "topics": [
+      "expressjs",
+      "nodejs",
+      "vue",
+      "vuecli4"
+    ],
+    "fork": false,
+    "archived": true,
+    "stargazers_count": 0,
+    "created_at": "2020-06-02T21:30:02Z",
+    "pushed_at": "2022-01-18T14:16:35Z"
+  },
+  {
+    "name": "codebase-design-evaluation",
+    "description": "Design evaulation of the resilience4j library codebase, with focus on best practices and design",
+    "language": "TeX",
+    "topics": [
+      "analysis",
+      "code-quality",
+      "pmd",
+      "sonarqube"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-10-29T21:01:02Z",
+    "pushed_at": "2024-11-04T16:54:53Z"
+  },
+  {
+    "name": "concurrency-spin-model-checker",
+    "description": "SPIN model checker integration to verify the correctness of a sequential and concurrent program",
+    "language": "TeX",
+    "topics": [
+      "concurrency",
+      "model-checking",
+      "promela",
+      "software-analysis",
+      "spin"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-04-29T08:13:00Z",
+    "pushed_at": "2024-05-18T15:02:06Z"
+  },
+  {
+    "name": "confidential-storm",
+    "description": "Apache Storm + Apache Teaclave for confidential computing",
+    "language": "Jupyter Notebook",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-11-03T13:06:39Z",
+    "pushed_at": "2026-11-22T13:52:55Z"
+  },
+  {
+    "name": "covid-ticino",
+    "description": "Analysis of Covid pandemic cases in Ticino, Switzerland",
+    "language": "Jupyter Notebook",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2023-11-19T18:05:51Z",
+    "pushed_at": "2023-11-20T17:27:35Z"
+  },
+  {
+    "name": "CPTMeetingRoomScheduler",
+    "description": "Schedule a meeting from any device, anywhere, anytime.",
+    "language": "JavaScript",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2019-09-03T13:39:28Z",
+    "pushed_at": "2021-06-22T15:38:17Z"
+  },
+  {
+    "name": "design-pattern-analysis",
+    "description": "Comprehensive analysis of design pattern implementations in the Caffeine Java library, with focus on architectural impact.",
+    "language": "TeX",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-10-02T13:58:55Z",
+    "pushed_at": "2024-11-04T16:54:00Z"
+  },
+  {
+    "name": "distributed-web-crawler",
+    "description": "Distributed Rust web crawler with concurrent agents, RabbitMQ for task queuing, and Redis for URL tracking; supports robots.txt and configurable crawl depth",
+    "language": "Rust",
+    "topics": [
+      "crawler",
+      "multithreading",
+      "rabbitmq",
+      "redis"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-02-10T13:35:19Z",
+    "pushed_at": "2025-08-22T16:55:26Z"
+  },
+  {
+    "name": "dog-emotion-detection",
+    "description": "Detect whether your dog is happy, sad, angry or relaxed",
+    "language": null,
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-02-22T17:48:23Z",
+    "pushed_at": "2024-02-22T17:48:23Z"
+  },
+  {
+    "name": "dotfiles",
+    "description": "A collection of my personal configuration files (`dotfiles`) for various tools and applications, designed for easy management and synchronization across multiple devices.",
+    "language": "Shell",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2024-06-12T14:59:30Z",
+    "pushed_at": "2025-12-02T11:06:27Z"
+  },
+  {
+    "name": "DuxBack",
+    "description": "Official duxback.ie website",
+    "language": "PHP",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2019-08-01T13:44:15Z",
+    "pushed_at": "2019-08-01T14:03:54Z"
+  },
+  {
+    "name": "epfl-beamer-template",
+    "description": "A minimal LaTeX Beamer template for EPFL presentations, including sample slides and support for mathematical notation.",
+    "language": "TeX",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-06-13T18:15:55Z",
+    "pushed_at": "2025-06-13T19:32:04Z"
+  },
+  {
+    "name": "FaceDetection",
+    "description": "Face & Eyes detection using Python3 and OpenCV",
+    "language": "Python",
+    "topics": [
+      "eye-detection",
+      "face-detection",
+      "image-analysis",
+      "opencv",
+      "python",
+      "webcam-capture"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 2,
+    "created_at": "2019-06-03T14:40:40Z",
+    "pushed_at": "2019-06-08T21:32:00Z"
+  },
+  {
+    "name": "geographical-friendship-network",
+    "description": "Simulation of a social network formation influenced by geographical features and distance",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "erdos-renyi",
+      "friendship-network",
+      "probabilistic-models",
+      "social-network"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 2,
+    "created_at": "2023-10-27T06:48:38Z",
+    "pushed_at": "2023-11-05T22:55:21Z"
+  },
+  {
+    "name": "gramine-java-benchmark",
+    "description": "Evaluating Java runtime performance and overhead under Gramine (Intel SGX)",
+    "language": "Java",
+    "topics": [
+      "benchmark",
+      "confidential-computing",
+      "graalvm",
+      "graalvm-native-image",
+      "gramine",
+      "java",
+      "multithreading",
+      "sgx",
+      "tls"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-10-17T21:40:44Z",
+    "pushed_at": "2025-11-03T01:04:21Z"
+  },
+  {
+    "name": "ImageReader",
+    "description": "Using Flask and Tesseract this website is able to read all the text written in an image using OCR (Optical Character Recognition).",
+    "language": "JavaScript",
+    "topics": [
+      "flask",
+      "jinja2-templates",
+      "ocr",
+      "ocr-recognition",
+      "python3",
+      "tesseract-ocr",
+      "tesseract-ocr-api"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 22,
+    "created_at": "2019-07-25T08:42:05Z",
+    "pushed_at": "2023-05-01T21:14:43Z"
+  },
+  {
+    "name": "in-house-greenhouse",
+    "description": "🐛 A new generation of smart indoor greenhouses!",
+    "language": "TypeScript",
+    "topics": [
+      "docker",
+      "graphql",
+      "hacktoberfest",
+      "microservices",
+      "postgresql",
+      "proxy-server",
+      "react-native-app",
+      "smart-greenhouse"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 135,
+    "created_at": "2022-02-22T12:17:07Z",
+    "pushed_at": "2023-10-26T08:34:46Z"
+  },
+  {
+    "name": "it-salary-analysis",
+    "description": "💰 Analysis of Salaries in IT Roles: DevOps, Cyber Security, and AI",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "ai",
+      "cybersecurity",
+      "data-science",
+      "devops",
+      "jupyter-notebook",
+      "salary-analysis"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 13,
+    "created_at": "2022-11-23T13:55:44Z",
+    "pushed_at": "2022-11-29T20:48:15Z"
+  },
+  {
+    "name": "java-bytecode-analysis",
+    "description": "Static analysis of Java bytecode using ASM to extract method, instruction, and branch metrics.",
+    "language": "Java",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-09-24T20:24:46Z",
+    "pushed_at": "2025-09-25T20:48:59Z"
+  },
+  {
+    "name": "latex-assignment-template",
+    "description": "A simple LaTeX template for university assignments.",
+    "language": "TeX",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-03-18T14:40:27Z",
+    "pushed_at": "2024-10-31T11:56:47Z"
+  },
+  {
+    "name": "leetcode",
+    "description": "LeetCode problems solutions (doing in my freetime)",
+    "language": "C++",
+    "topics": [
+      "leetcode-solutions"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-02-05T11:21:29Z",
+    "pushed_at": "2026-06-22T12:03:24Z"
+  },
+  {
+    "name": "libpcap-fuzzing",
+    "description": "Fuzzing libpcap for the lolz",
+    "language": null,
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 2,
+    "created_at": "2025-04-14T18:10:45Z",
+    "pushed_at": "2025-04-14T18:15:58Z"
+  },
+  {
+    "name": "lucadibello",
+    "description": "Personal website written in NextJS + TypeScript + Chakra UI",
+    "language": "TypeScript",
+    "topics": [
+      "personal-website"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2021-08-05T11:32:32Z",
+    "pushed_at": "2026-12-29T14:17:22Z"
+  },
+  {
+    "name": "macos-zerotrust-lanmonitor",
+    "description": "Automatic MacOS routing table patch for secure local server access via Zero Trust networks using Cloudflare WARP",
+    "language": "Shell",
+    "topics": [
+      "macos",
+      "system-service",
+      "zerotrust"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-02-22T20:07:37Z",
+    "pushed_at": "2024-03-11T08:08:26Z"
+  },
+  {
+    "name": "mandelbrot-mpi",
+    "description": "Parallel Mandelbrot set computation using MPI for efficient computation.",
+    "language": "C",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2024-11-14T16:42:06Z",
+    "pushed_at": "2024-11-14T20:30:20Z"
+  },
+  {
+    "name": "mbp-hyprland",
+    "description": "My Hyprland configuration for my Macbook Pro 2019 running T2Linux kernel",
+    "language": "Shell",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-12-11T21:32:43Z",
+    "pushed_at": "2026-07-27T16:29:57Z"
+  },
+  {
+    "name": "mbp-niri",
+    "description": "Niri configuration for my MacBook Pro (13-inch, late 2020) running Arch Linux with the T2 Linux  kernel",
+    "language": null,
+    "topics": [
+      "niri-config",
+      "t2-linux"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-08-19T16:54:33Z",
+    "pushed_at": "2026-08-21T11:28:01Z"
+  },
+  {
+    "name": "micro-alarm-system",
+    "description": "🔐 A simple alarm system using Diligent Basys MX3 Microcontroller",
+    "language": "C",
+    "topics": [
+      "alarm-system",
+      "basys3",
+      "security-system"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2021-12-22T14:31:02Z",
+    "pushed_at": "2022-02-21T14:35:07Z"
+  },
+  {
+    "name": "MindBricks",
+    "description": "🧠 An intelligent study companion that helps you build better study habits, one brick at a time.",
+    "language": "Java",
+    "topics": [
+      "education",
+      "gamification",
+      "pomodoro-technique",
+      "sensor-monitoring",
+      "study-tracker"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2026-01-22T15:26:45Z",
+    "pushed_at": "2026-01-22T23:33:52Z"
+  },
+  {
+    "name": "mininet-yaml",
+    "description": "🛜 Create and manage virtual networks through simple YAML configuration files",
+    "language": "Python",
+    "topics": [
+      "linear-programming",
+      "mininet",
+      "network-analysis",
+      "traffic-engineering",
+      "virtual-networking"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 18,
+    "created_at": "2024-04-02T13:07:35Z",
+    "pushed_at": "2025-11-11T11:19:21Z"
+  },
+  {
+    "name": "minum-refactoring",
+    "description": "This project presents the refactoring of the Minum Java Web Framework, targeting the \"logging\" and \"queue\" packages",
+    "language": "Java",
+    "topics": [
+      "desig",
+      "refactoring"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-11-22T00:18:51Z",
+    "pushed_at": "2024-11-22T11:03:02Z"
+  },
+  {
+    "name": "ml-framework-from-scratch",
+    "description": "Simple neural network framework implemented entirely from scratch in Python + NumPy",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "machine-learning",
+      "neural-network"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-11-28T16:23:38Z",
+    "pushed_at": "2024-11-30T17:52:12Z"
+  },
+  {
+    "name": "mmkp",
+    "description": "Multiple-choice Multidimensional Knapsack Problem implementation in C++",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "cplex",
+      "greedy",
+      "local-search",
+      "mmkp",
+      "optimization-algorithms",
+      "simulated-annealing"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 6,
+    "created_at": "2023-03-02T09:54:50Z",
+    "pushed_at": "2023-05-20T08:54:30Z"
+  },
+  {
+    "name": "movers-sat-problem",
+    "description": "📦 SAT solver for scheduling team-based multi-floor furniture moving",
+    "language": "TypeScript",
+    "topics": [
+      "optimization-algorithms",
+      "python",
+      "reactjs",
+      "sat-solver",
+      "z3-solver"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-05-06T08:26:15Z",
+    "pushed_at": "2024-06-10T14:27:57Z"
+  },
+  {
+    "name": "network-attack-detection",
+    "description": "Advanced detection of port scanning, DoS and malware attacks using Machine Learning techniques",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "classification",
+      "machine-learning",
+      "network-attacks",
+      "security-tools",
+      "sklearn"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 14,
+    "created_at": "2023-03-24T12:41:29Z",
+    "pushed_at": "2023-05-18T20:25:38Z"
+  },
+  {
+    "name": "nextjs-customer-manager",
+    "description": "A NextJS employee manager PWA based on my awesome boilerplate & Chinook DB!",
+    "language": "TypeScript",
+    "topics": [
+      "chinook-database",
+      "demo-app",
+      "nextjs",
+      "pwa"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 3,
+    "created_at": "2023-01-03T16:17:47Z",
+    "pushed_at": "2023-02-03T09:13:55Z"
+  },
+  {
+    "name": "nextjs-jwt-auth-boilerplate",
+    "description": "NextJS + ChakraUI + Prisma + JWT-based Authentication + Two-Factor Authentication + Sentry",
+    "language": "TypeScript",
+    "topics": [
+      "jwt-authentication",
+      "nextjs",
+      "nextjs-13",
+      "prisma",
+      "sentry",
+      "two-factor-authentication"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 114,
+    "created_at": "2022-11-13T18:27:07Z",
+    "pushed_at": "2023-10-25T16:58:44Z"
+  },
+  {
+    "name": "nix-config",
+    "description": "Declarative macOS system configuration and dotfiles managed with Nix flakes, nix-darwin, and Home Manager for a reproducible environment",
+    "language": "Nix",
+    "topics": [
+      "home-manager",
+      "macos",
+      "nix-darwin"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 2,
+    "created_at": "2025-12-05T00:01:45Z",
+    "pushed_at": "2026-12-28T11:28:02Z"
+  },
+  {
+    "name": "nvim",
+    "description": "My custom LazyVim configuration for Neovim ",
+    "language": "Lua",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-03-05T21:02:30Z",
+    "pushed_at": "2026-12-10T11:55:34Z"
+  },
+  {
+    "name": "oe-java",
+    "description": "Proof Of Concept - OpenEnclave in Java using JNI",
+    "language": "CMake",
+    "topics": [
+      "arm-trustzone",
+      "confidential-computing",
+      "intel-sgx",
+      "java",
+      "jni",
+      "openenclave"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-10-04T09:13:54Z",
+    "pushed_at": "2025-10-10T08:16:17Z"
+  },
+  {
+    "name": "opencode-container",
+    "description": "OpenCode container with LSPs, debuggers, and binary analysis tools",
+    "language": "Dockerfile",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-01-19T10:00:27Z",
+    "pushed_at": "2026-01-19T15:28:52Z"
+  },
+  {
+    "name": "openenclave-toy",
+    "description": "Toy project to understand how openenclave works :)",
+    "language": "C++",
+    "topics": [
+      "arm-trustzone",
+      "intel-sgx",
+      "openenclave"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-09-26T06:55:36Z",
+    "pushed_at": "2025-10-10T15:08:35Z"
+  },
+  {
+    "name": "p2p-chat",
+    "description": "A lightweight, decentralized chat service built on top of an unstructured peer-to-peer network",
+    "language": "Python",
+    "topics": [
+      "p2p-chat",
+      "p2p-network",
+      "unstructured-p2p-network"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-10-28T20:55:58Z",
+    "pushed_at": "2024-11-07T01:22:52Z"
+  },
+  {
+    "name": "poc-teaclave-crash-isolate-svm",
+    "description": "Proof Of Concept - Teaclave crash when destroying enclave from other Thread",
+    "language": "Makefile",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2025-11-14T16:53:31Z",
+    "pushed_at": "2025-11-14T19:16:02Z"
+  },
+  {
+    "name": "poc-teaclave-sgx-multithreading",
+    "description": "Proof of Concept - Java multi-threading on SGX2 using Apache Teaclave ",
+    "language": "Java",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-04-02T20:16:39Z",
+    "pushed_at": "2026-04-20T12:59:03Z"
+  },
+  {
+    "name": "poisson-pde-petsc",
+    "description": "Finite-difference Poisson solver in Python and PETSc, with validation, benchmark, and scaling tooling.",
+    "language": "C",
+    "topics": [
+      "hpc",
+      "mpi",
+      "petsc",
+      "poisson-equation",
+      "python"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-10-10T13:00:39Z",
+    "pushed_at": "2025-10-10T14:58:01Z"
+  },
+  {
+    "name": "RimeSegateBot",
+    "description": " 📸 This telegram bot is able to download videos from remote urls thanks to the embedded youtube-dl library and upload them on OpenLoad or VeryStream",
+    "language": "Python",
+    "topics": [
+      "automation",
+      "cv2",
+      "media-downloader",
+      "opencv",
+      "openload",
+      "python",
+      "python3",
+      "telegram",
+      "telegram-bot",
+      "telegram-bot-python",
+      "video",
+      "youtube",
+      "youtube-dl"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 9,
+    "created_at": "2019-06-17T11:44:13Z",
+    "pushed_at": "2023-05-22T22:29:34Z"
+  },
+  {
+    "name": "RoadSense",
+    "description": "Mapping road bumps with IoT for safer, smoother rides.",
+    "language": "C++",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 3,
+    "created_at": "2024-09-25T14:44:30Z",
+    "pushed_at": "2024-12-22T10:43:01Z"
+  },
+  {
+    "name": "rust-warmup",
+    "description": "Some simple programs written in Rust",
+    "language": "Rust",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-11-16T21:17:17Z",
+    "pushed_at": "2024-11-16T22:31:38Z"
+  },
+  {
+    "name": "simple-tls",
+    "description": "Simple TLS protocol implementation featuring client + server",
+    "language": "C",
+    "topics": [
+      "cli-app",
+      "tls"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-05-25T14:10:50Z",
+    "pushed_at": "2024-06-01T15:31:14Z"
+  },
+  {
+    "name": "spring-graphql-keycloak-boilerplate",
+    "description": "Spring Boot v3 + GraphQL + GraphiQL + KeyCloak boilerplate ",
+    "language": "Java",
+    "topics": [
+      "graphiql",
+      "graphql",
+      "keycloak",
+      "oauth2",
+      "spring"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2023-03-03T09:39:31Z",
+    "pushed_at": "2023-04-24T09:33:50Z"
+  },
+  {
+    "name": "storm-nsc-classifier",
+    "description": "Proof-of-Concept: Encrypted Data Classification leveraging Network-Side Channel leaks on Apache Storm",
+    "language": null,
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-12-19T13:50:55Z",
+    "pushed_at": "2026-12-19T13:50:57Z"
+  },
+  {
+    "name": "SwissJobRightNow",
+    "description": "👷🏽 Find a your dream job in Switzerland in very little time using this awesome tool",
+    "language": "Python",
+    "topics": [
+      "automation",
+      "python3",
+      "tool"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 10,
+    "created_at": "2022-03-17T09:11:01Z",
+    "pushed_at": "2024-12-22T11:06:48Z"
+  },
+  {
+    "name": "tcp-congestion-analysis-tool",
+    "description": "A simple tool written in C that allows to test different TCP congestion control algorithms by sending random data to network hosts.",
+    "language": "TeX",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 2,
+    "created_at": "2024-03-18T18:15:00Z",
+    "pushed_at": "2024-04-13T21:21:22Z"
+  },
+  {
+    "name": "tdx-storm",
+    "description": "Running Apache Storm inside Intel TDX ",
+    "language": null,
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2026-12-19T13:43:26Z",
+    "pushed_at": "2026-12-19T13:43:28Z"
+  },
+  {
+    "name": "teaclave-java-benchmark",
+    "description": "Evaluating Java runtime performance and overhead under the Apache Teaclave SDK (Intel SGX)",
+    "language": "Java",
+    "topics": [
+      "benchmark",
+      "confidential-computing",
+      "graalvm",
+      "graalvm-native-image",
+      "multithreading",
+      "sgx",
+      "teaclave"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-10-28T17:45:23Z",
+    "pushed_at": "2025-11-06T16:15:56Z"
+  },
+  {
+    "name": "tmux-fuzzing",
+    "description": "Enhanced fuzzing for tmux using OSS-Fuzz. Includes custom `cmd-fuzzer` and `argument-fuzzer` harnesses for improved code coverage and a PoC for `CVE-2020-27347`",
+    "language": "HTML",
+    "topics": [
+      "cve-2020-27347",
+      "exploit-development",
+      "fuzzing",
+      "oss-fuzz",
+      "security",
+      "software-security",
+      "tmux",
+      "vulnerability-analysis"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2025-05-16T08:46:17Z",
+    "pushed_at": "2025-05-16T12:09:53Z"
+  },
+  {
+    "name": "ToiletSimulation",
+    "description": "This program simulates the SAMT's 4th floor bathroom",
+    "language": "Java",
+    "topics": [
+      "concurrent-programming",
+      "gui",
+      "java",
+      "simulation"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2018-12-28T20:25:21Z",
+    "pushed_at": "2019-01-09T22:34:29Z"
+  },
+  {
+    "name": "TorchioAntico",
+    "description": "🌏 Official Al Torchio Antico hotel-restourant website",
+    "language": "Vue",
+    "topics": [
+      "expressjs",
+      "jwt-authentication",
+      "mysql",
+      "pwa",
+      "ssr",
+      "vuejs"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2020-09-08T09:31:12Z",
+    "pushed_at": "2022-06-08T11:48:04Z"
+  },
+  {
+    "name": "turing-machines",
+    "description": "A collection of working Turing Machines with different purposes",
+    "language": null,
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-03-25T07:14:22Z",
+    "pushed_at": "2024-03-25T08:19:52Z"
+  },
+  {
+    "name": "TuttiDealFinder",
+    "description": "🔥 Be the first to find the best deals on Tutti.ch thanks to TuttiDealFinder and its Telegram bot ",
+    "language": "Python",
+    "topics": [
+      "beautifulsoup4",
+      "python",
+      "telegram-bot",
+      "tutti-ch",
+      "webscraper"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2019-03-16T13:39:14Z",
+    "pushed_at": "2019-04-05T19:32:28Z"
+  },
+  {
+    "name": "VehicleRegistrationPlateRecognizer",
+    "description": "This program is able to read vehicles registration plates using OpenCV and OCR (Optical Character Recognition)",
+    "language": "Python",
+    "topics": [
+      "image-processing",
+      "ocr-recognition",
+      "opencv-python",
+      "pytesseract",
+      "tesseract-ocr",
+      "vehicle-plate"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2019-08-11T21:36:04Z",
+    "pushed_at": "2019-08-11T23:59:53Z"
+  },
+  {
+    "name": "VirtualSafe",
+    "description": "🔒 Crypt your directories and make your files completely unreadable!",
+    "language": "Python",
+    "topics": [
+      "cryptography",
+      "fernet",
+      "privacy-tools",
+      "python",
+      "security",
+      "security-tool"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 3,
+    "created_at": "2019-04-22T17:10:33Z",
+    "pushed_at": "2019-04-25T00:47:17Z"
+  },
+  {
+    "name": "votechain",
+    "description": "Ethereum blockchain APIs for VoteChain client",
+    "language": "Solidity",
+    "topics": [],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-11-25T11:13:47Z",
+    "pushed_at": "2024-12-11T11:11:43Z"
+  },
+  {
+    "name": "votechain-client",
+    "description": "Web client for the VoteChain Ethereum Blockchain",
+    "language": "TypeScript",
+    "topics": [
+      "prisma",
+      "remix",
+      "tailwindcss",
+      "typescript",
+      "vite"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2024-11-27T14:41:40Z",
+    "pushed_at": "2024-12-13T12:23:27Z"
+  },
+  {
+    "name": "votechain-relay",
+    "description": "VoteChain Relay Server – Gas-Free Ethereum Transactions via meta-transactions",
+    "language": "Rust",
+    "topics": [
+      "actix",
+      "alloy",
+      "diesel-rs",
+      "ethereum",
+      "meta-transactions",
+      "relay-server",
+      "rust"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2024-11-27T14:41:02Z",
+    "pushed_at": "2024-12-17T11:03:07Z"
+  },
+  {
+    "name": "WeaponizedPing",
+    "description": "🔫 A weaponized ping implementation that includes concealed data in the packet payload.",
+    "language": "Python",
+    "topics": [
+      "exploit",
+      "icmp-tunnel",
+      "ping",
+      "pinger",
+      "python3"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 3,
+    "created_at": "2022-05-25T10:59:05Z",
+    "pushed_at": "2022-05-26T07:20:54Z"
+  },
+  {
+    "name": "WeatherAdvancedForecast",
+    "description": "🌦 Advanced weather forecasts with AI-powered pollution levels prediction",
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "prediction",
+      "pwa-app",
+      "react",
+      "tableau",
+      "typescript",
+      "weather",
+      "weather-app"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 1,
+    "created_at": "2021-11-03T07:57:08Z",
+    "pushed_at": "2021-11-08T19:56:29Z"
+  },
+  {
+    "name": "wiremap",
+    "description": "🛰️ A sophisticated network mapper and analyser",
+    "language": "TypeScript",
+    "topics": [
+      "agentless",
+      "network-analysis",
+      "network-mapper"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2023-02-22T15:31:52Z",
+    "pushed_at": "2026-01-29T06:59:08Z"
+  },
+  {
+    "name": "wiremap-public",
+    "description": "🛰️  A sophisticated network mapper and analyser (confidential project - heavily redacted)",
+    "language": null,
+    "topics": [
+      "network-analysis",
+      "network-forensics",
+      "network-security"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "created_at": "2023-06-20T14:55:25Z",
+    "pushed_at": "2024-01-31T08:20:19Z"
+  },
+  {
+    "name": "zerotrust-your-home",
+    "description": "🔐 Securing Your Digital Sanctuary, Trust None, Protect Everything.",
+    "language": "Shell",
+    "topics": [
+      "backup-restore",
+      "continuous-monitoring",
+      "home-automation",
+      "log-management",
+      "privacy-by-design",
+      "security-by-design",
+      "zero-trust"
+    ],
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 193,
+    "created_at": "2023-05-24T16:15:17Z",
+    "pushed_at": "2026-09-25T19:29:32Z"
   }
-}
+]

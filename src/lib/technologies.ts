@@ -6,7 +6,6 @@ export const technologies: Record<string, string> = {
   "CVE-2020-27347": "https://nvd.nist.gov/vuln/detail/CVE-2020-27347",
   Ethereum: "https://ethereum.org",
   Gradle: "https://gradle.org",
-  Gramine: "https://gramineproject.io",
   GraphQL: "https://graphql.org",
   "Intel SGX":
     "https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html",

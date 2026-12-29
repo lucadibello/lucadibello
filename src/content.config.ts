@@ -6,14 +6,13 @@ import { areas } from "./lib/areas";
 const projects = defineCollection({
   loader: file("src/content/projects.yaml"),
   schema: z.object({
-    title: z.string(),
-    /** Repository name under github.com/lucadibello. */
-    repo: z.string(),
-    description: z.string(),
-    area: z.enum(areas),
-    stack: z.array(z.string()).min(1),
+    title: z.string().optional(),
+    description: z.string().optional(),
+    area: z.enum(areas).optional(),
+    stack: z.array(z.string()).min(1).optional(),
     /** Position on the home page. Leave out to list it on /projects/ only. */
     featured: z.number().int().optional(),
+    hidden: z.boolean().optional(),
   }),
 });
 
