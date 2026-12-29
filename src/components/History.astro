@@ -1,0 +1,41 @@
+---
+import InfoPopover from "@/components/InfoPopover.astro";
+import type { education } from "@/site";
+
+interface Props {
+  entries: typeof education;
+}
+const { entries } = Astro.props;
+---
+
+<ul class="space-y-6">
+  {
+    entries.map(({ title, period, place, href, body, thesis }, index) => (
+      <li>
+        <div class="flex items-baseline justify-between gap-4">
+          <h3 class="font-semibold">{title}</h3>
+          <p class="shrink-0 text-sm text-muted-foreground tabular-nums">{period}</p>
+        </div>
+        <p class="mt-1">
+          <a class="link" href={href}>{place}</a>
+        </p>
+        {body && <p class="mt-1 text-sm text-muted-foreground">{body}</p>}
+        {thesis && (
+          <div class="mt-3 border-l-2 pl-4 text-sm text-muted-foreground">
+            <div>
+              Thesis:{" "}
+              <a class="link text-foreground" href={thesis.href}>{thesis.title}</a>{" "}
+              <InfoPopover id={`thesis-${index}`} label={`About the ${title} thesis`}>
+                <p>{thesis.body}</p>
+              </InfoPopover>
+            </div>
+            <p class="mt-1">
+              Supervised by {thesis.supervisors}. Code:{" "}
+              <a class="link text-foreground" href={thesis.project.href}>{thesis.project.label}</a>
+            </p>
+          </div>
+        )}
+      </li>
+    ))
+  }
+</ul>

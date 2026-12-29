@@ -1,0 +1,22 @@
+---
+import type { Spec } from "@/site";
+
+interface Props {
+  rows: Spec[];
+}
+const { rows } = Astro.props;
+---
+
+<dl class="divide-y">
+  {
+    rows.map(({ label, value, link }) => (
+      <div class="grid gap-x-4 py-2.5 sm:grid-cols-[8.5rem_1fr]">
+        <dt class="text-muted-foreground">{label}</dt>
+        <dd>
+          {value}
+          {link && <>{" "}<a class="link" href={link.href}>{link.label}</a></>}
+        </dd>
+      </div>
+    ))
+  }
+</dl>

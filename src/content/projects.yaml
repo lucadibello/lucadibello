@@ -1,0 +1,119 @@
+- id: confidential-storm
+  title: Confidential Storm
+  repo: confidential-storm
+  description: My master’s thesis project. It runs differentially private stream processing inside Intel SGX enclaves on Apache Storm, and extends Apache Teaclave with Java 17 and multithreading.
+  area: Confidential computing
+  stack: [Java, Apache Teaclave, Intel SGX]
+  featured: 1
+- id: gramine-java-benchmark
+  title: Gramine Java Benchmark
+  repo: gramine-java-benchmark
+  description: Compares ways to run Java inside Intel SGX with Gramine. Native images started faster than a full JVM and reached about 5× speedup with eight clients.
+  area: Confidential computing
+  stack: [Java, Gramine, Intel SGX]
+  featured: 2
+- id: tmux-fuzzing
+  title: Fuzzing tmux
+  repo: tmux-fuzzing
+  description: Two new fuzzers for tmux, built on OSS-Fuzz. One raised line coverage of its argument parser from about 6% to 67%. Also reproduces a known bug, CVE-2020-27347.
+  area: Security
+  stack: [C, OSS-Fuzz]
+  featured: 3
+- id: mininet-yaml
+  title: Mininet-YAML
+  repo: mininet-yaml
+  description: Describe a virtual network and its traffic in a YAML file, and the tool builds it in Mininet and computes the best routes with integer programming.
+  area: Systems
+  stack: [Python, Mininet]
+  featured: 4
+- id: zerotrust-your-home
+  title: ZeroTrust Your Home
+  repo: zerotrust-your-home
+  description: A fully dockerized home server that configures itself, with OS hardening, access through Cloudflare Zero Trust, monitoring and encrypted backups. It began as the case study for my bachelor’s thesis.
+  area: Security
+  stack: [Shell, Docker, Cloudflare Zero Trust, Traefik]
+  featured: 5
+- id: teaclave-java-benchmark
+  title: Teaclave Java Benchmark
+  repo: teaclave-java-benchmark
+  description: Measures the performance and overhead of Java enclaves built with the Apache Teaclave SDK.
+  area: Confidential computing
+  stack: [Java, Apache Teaclave, Intel SGX]
+- id: attested-tls-server
+  title: Attested TLS Server
+  repo: attested-tls-server
+  description: A TLS server that proves it runs inside a genuine enclave through remote attestation (RA-TLS).
+  area: Confidential computing
+  stack: [C++, Open Enclave]
+- id: oe-java
+  title: Open Enclave from Java
+  repo: oe-java
+  description: A proof of concept that calls Open Enclave code from Java through JNI.
+  area: Confidential computing
+  stack: [Java, C++, Open Enclave]
+- id: apache-storm-starter
+  title: Apache Storm Starter
+  repo: apache-storm-starter
+  description: A ready-made dev container, Gradle build and running example for getting started with Apache Storm.
+  area: Systems
+  stack: [Java, Apache Storm]
+- id: distributed-web-crawler
+  title: Distributed Web Crawler
+  repo: distributed-web-crawler
+  description: Concurrent crawling agents that share work through RabbitMQ and track visited pages in Redis.
+  area: Systems
+  stack: [Rust, RabbitMQ, Redis]
+- id: p2p-chat
+  title: P2P Chat
+  repo: p2p-chat
+  description: A small decentralized chat service on top of an unstructured peer-to-peer network.
+  area: Systems
+  stack: [Python]
+- id: poisson-pde-petsc
+  title: Poisson Solver
+  repo: poisson-pde-petsc
+  description: A finite-difference Poisson solver with tooling for validation, benchmarking and scaling studies.
+  area: Systems
+  stack: [C, Python, PETSc, MPI]
+- id: network-attack-detection
+  title: Network Attack Detection
+  repo: network-attack-detection
+  description: Detects port scans, denial-of-service attacks and malware traffic with machine learning.
+  area: Security
+  stack: [Python, scikit-learn]
+- id: simple-tls
+  title: Simple TLS
+  repo: simple-tls
+  description: A small TLS implementation with a client and a server, written to understand the protocol.
+  area: Security
+  stack: [C]
+- id: roadsense
+  title: RoadSense
+  repo: RoadSense
+  description: Sensor nodes that turn cars into road scanners and show potholes and uneven surfaces on a live heatmap.
+  area: Systems
+  stack: [C++, Rust, RabbitMQ, React]
+- id: votechain
+  title: VoteChain Relay
+  repo: votechain-relay
+  description: Lets people use a voting app on Ethereum without paying gas, by relaying their signed transactions.
+  area: Applications
+  stack: [Rust, Ethereum]
+- id: in-house-greenhouse
+  title: In-House Greenhouse
+  repo: in-house-greenhouse
+  description: A smart indoor greenhouse with a mobile app, a GraphQL server and its own sensor hardware.
+  area: Applications
+  stack: [TypeScript, GraphQL, PostgreSQL]
+- id: nextjs-jwt-auth-boilerplate
+  title: Next.js Auth Boilerplate
+  repo: nextjs-jwt-auth-boilerplate
+  description: A Next.js starting point with JWT sessions and two-factor authentication.
+  area: Applications
+  stack: [TypeScript, Next.js, Prisma]
+- id: beer-search-engine
+  title: Beer Search Engine
+  repo: beer-search-engine
+  description: A search engine for beers, from the crawler to the ranking and the web interface.
+  area: Applications
+  stack: [TypeScript, Python, PyTerrier]

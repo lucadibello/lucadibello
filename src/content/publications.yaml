@@ -1,0 +1,11 @@
+# The Publications section appears on the home page once there is an entry here.
+#
+# - id: short-unique-id
+#   title: Paper title
+#   authors: [Luca Di Bello, Second Author]
+#   venue: Conference or journal
+#   year: 2027
+#   pdf: https://example.com/paper.pdf   # optional
+#   doi: https://doi.org/10.0000/0000    # optional
+#   code: https://github.com/...         # optional
+[]

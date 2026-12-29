@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk/wght.css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+  --background: oklch(0.988 0.004 165);
+  --foreground: oklch(0.25 0.02 170);
+  --muted: oklch(0.95 0.012 165);
+  --muted-foreground: oklch(0.47 0.022 170);
+  --primary: oklch(0.44 0.075 168);
+  --primary-foreground: oklch(0.985 0.005 165);
+  --secondary: oklch(0.93 0.025 165);
+  --secondary-foreground: oklch(0.32 0.05 168);
+  --accent: var(--secondary);
+  --accent-foreground: var(--secondary-foreground);
+  --destructive: oklch(0.55 0.2 27);
+  --border: oklch(0.89 0.012 165);
+  --input: oklch(0.83 0.018 165);
+  --ring: oklch(0.55 0.08 168);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.205 0.012 170);
+  --foreground: oklch(0.92 0.01 165);
+  --muted: oklch(0.265 0.016 170);
+  --muted-foreground: oklch(0.72 0.02 165);
+  --primary: oklch(0.8 0.08 165);
+  --primary-foreground: oklch(0.2 0.02 170);
+  --secondary: oklch(0.31 0.03 168);
+  --secondary-foreground: oklch(0.9 0.035 165);
+  --destructive: oklch(0.7 0.17 25);
+  --border: oklch(0.32 0.015 170);
+  --input: oklch(0.4 0.02 170);
+  --ring: oklch(0.7 0.08 165);
+}
+
+@theme inline {
+  --font-sans: "Hanken Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+@utility link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in oklch, var(--primary) 45%, transparent);
+  text-underline-offset: 0.2em;
+  transition: color 150ms, text-decoration-color 150ms;
+
+  &:hover {
+    color: var(--primary);
+    text-decoration-color: currentColor;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}

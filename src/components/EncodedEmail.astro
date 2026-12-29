@@ -1,0 +1,51 @@
+---
+import { Button } from "@/components/ui/button";
+
+interface Props {
+  address: string;
+}
+const encoded = btoa(Astro.props.address);
+---
+
+<encoded-email class="block" data-encoded={encoded}>
+  <p data-hint>
+    This is my email address in base64, which keeps most scrapers away. Decode it yourself or let the page do it.
+  </p>
+  <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
+    <code data-output class="font-mono text-base break-all">{encoded}</code>
+    <Button variant="outline" size="lg">Decode address</Button>
+  </div>
+</encoded-email>
+
+<script>
+  const FRAMES = 14;
+
+  class EncodedEmail extends HTMLElement {
+    connectedCallback() {
+      this.querySelector("button")?.addEventListener("click", () => this.reveal(), { once: true });
+    }
+
+    async reveal() {
+      const encoded = this.dataset.encoded ?? "";
+      const address = atob(encoded);
+      const output = this.querySelector("[data-output]")!;
+
+      const link = document.createElement("a");
+      link.href = `mailto:${address}`;
+      link.className = "link";
+      link.setAttribute("aria-label", address);
+      link.textContent = address;
+      output.replaceChildren(link);
+      this.querySelector("button")?.remove();
+      link.focus({ preventScroll: true });
+
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      for (let frame = 0; frame <= FRAMES; frame++) {
+        const done = Math.round((address.length * frame) / FRAMES);
+        link.textContent = address.slice(0, done) + encoded.slice(done, address.length);
+        await new Promise((resolve) => setTimeout(resolve, 30));
+      }
+    }
+  }
+  customElements.define("encoded-email", EncodedEmail);
+</script>

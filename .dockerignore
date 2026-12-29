@@ -2,8 +2,12 @@
 .env.*
 .git
 .gitignore
+.claude
+.astro
 node_modules
-build
-.react-router
+dist
+tests
+test-results
+playwright-report
 .DS_Store
 *.md

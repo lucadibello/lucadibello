@@ -1,0 +1,17 @@
+---
+import { ProjectBrowser } from "@/components/project-browser";
+import Layout from "@/layouts/Layout.astro";
+import { getProjects } from "@/lib/projects";
+import { site } from "@/site";
+
+const projects = await getProjects();
+---
+
+<Layout title="Projects" description="Open-source projects by Luca Di Bello, from confidential computing to web applications.">
+  <h1 class="pt-12 text-4xl font-bold tracking-tight sm:pt-20">Projects</h1>
+  <p class="mt-4 mb-10 max-w-[38rem] text-muted-foreground">
+    A selection of my open-source work. Everything else is on{" "}
+    <a class="link text-foreground" href={`${site.github}?tab=repositories`}>GitHub</a>.
+  </p>
+  <ProjectBrowser client:load projects={projects} />
+</Layout>

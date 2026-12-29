@@ -1,0 +1,22 @@
+---
+import Section from "@/components/Section.astro";
+import SpecTable from "@/components/SpecTable.astro";
+import Layout from "@/layouts/Layout.astro";
+import { setup } from "@/site";
+---
+
+<Layout title="Setup" description="The hardware and software Luca Di Bello works with.">
+  <h1 class="pt-12 text-4xl font-bold tracking-tight sm:pt-20">Setup</h1>
+  <p class="mt-4 mb-12 max-w-[38rem] text-muted-foreground">
+    I work on three machines: two Macs that share one configuration, and an older MacBook that I moved to Linux.
+  </p>
+  {
+    setup.map(({ title, id, rows }) => (
+      <Section title={title} id={id}>
+        <div class="-my-2.5">
+          <SpecTable rows={rows} />
+        </div>
+      </Section>
+    ))
+  }
+</Layout>

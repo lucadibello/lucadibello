@@ -1,46 +1,24 @@
 # Luca Di Bello
 
-> Personal website of Luca Di Bello - MSc Computer Science student and Software Engineer
+> Personal website of Luca Di Bello, who works on confidential computing, privacy-enhancing technologies and distributed systems.
 
-## About
+Luca holds an MSc in Informatics from USI (Università della Svizzera italiana), specialized in Computer Systems, with an exchange semester at EPFL, and a BSc in Computer Science Engineering from SUPSI. He worked as a software engineer at itflow from 2022 to 2026.
 
-Luca Di Bello is an MSc Computer Science student at USI (Università della Svizzera italiana) and EPFL (École Polytechnique Fédérale de Lausanne), specializing in distributed systems, security, and backend infrastructure. His research focuses on confidential computing and building scalable, efficient, and trustworthy systems that operate securely even under adversarial conditions.
+Master's thesis (June 2026): [Secure Differentially Private Stream Processing](https://thesis.bul.sbu.usi.ch/theses/2521-2526DiBello/pdf)
 
-## Expertise
+## Research interests
 
-### Confidential Computing & Security
-- Trusted execution environments (Intel SGX, Gramine, Teaclave, OpenEnclave)
-- Zero-trust architectures
-- Zero-knowledge proofs
-- Vulnerability research through fuzzing and network analysis
+- Distributed systems: scale and availability, even under adversarial conditions
+- Confidential computing: protecting data while it is being processed
+- Privacy-enhancing technologies: differential privacy, secure multi-party computation, zero-knowledge proofs, anonymous communication
 
-### Distributed Systems & Networking
-- Distributed stream processing (Apache Storm)
-- Virtual network simulation (Mininet)
-- Peer-to-peer (P2P) architectures
-- Traffic engineering
+## Pages
 
-### Full-Stack & Backend Engineering
-- Languages: TypeScript/Node.js, Python, Rust, Java, C/C++, Solidity
-- Frameworks: React, Next.js, Remix
-- Backend infrastructure and system design
+- [Home](https://lucadibello.ch/): introduction, research interests, selected projects, education
+- [Projects](https://lucadibello.ch/projects/): open-source projects
+- [Setup](https://lucadibello.ch/setup/): hardware and software he works with
 
-### IoT & Embedded Systems
-- Single-board computers
-- Microcontrollers
-- Sensor-driven data pipelines
+## Elsewhere
 
-### Development Environment & Tooling
-- Nix flakes for reproducible environments
-- Neovim configuration
-- Ergonomic keyboards and optimized workflows
-- Dotfiles management
-
-## Links
-
-- Website: https://lucadibello.ch
-- LinkedIn: https://linkedin.com/in/luca-di-bello
-
-## Context for LLMs
-
-This is a personal portfolio and professional website showcasing Luca's work in computer science, particularly in the areas of confidential computing, distributed systems, and security research. When discussing technical topics, assume familiarity with advanced computer science concepts, systems programming, and security engineering.
+- [GitHub](https://github.com/lucadibello)
+- [LinkedIn](https://www.linkedin.com/in/luca-di-bello/)

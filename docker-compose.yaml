@@ -1,10 +1,11 @@
-# Docker compose file for running the application
+# Values come from .env and are baked in at build time: rebuild after changing them.
 services:
   website:
     container_name: lucadibello-website
     build:
       context: .
-      dockerfile: Dockerfile
-    env_file: .env
+      args:
+        MAIL_ADDRESS: ${MAIL_ADDRESS:-}
+        GOOGLE_ANALYTICS_ID: ${GOOGLE_ANALYTICS_ID:-}
     ports:
       - "80:3000"

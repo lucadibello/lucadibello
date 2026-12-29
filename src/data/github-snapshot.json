@@ -1,0 +1,392 @@
+{
+  "apache-storm-starter": {
+    "stars": 1,
+    "created": "2025-09-22",
+    "updated": "2025-11-13"
+  },
+  "attested-tls-server": {
+    "stars": 0,
+    "created": "2025-10-09",
+    "updated": "2025-10-13"
+  },
+  "AutoCloudTech": {
+    "stars": 0,
+    "created": "2019-07-04",
+    "updated": "2019-07-31"
+  },
+  "beer-search-engine": {
+    "stars": 6,
+    "created": "2023-10-18",
+    "updated": "2024-06-12"
+  },
+  "bytecode-control-flow-graph": {
+    "stars": 0,
+    "created": "2026-02-10",
+    "updated": "2026-02-10"
+  },
+  "bytecode-static-call-graph": {
+    "stars": 0,
+    "created": "2026-02-10",
+    "updated": "2026-02-10"
+  },
+  "ChiassoTV": {
+    "stars": 0,
+    "created": "2019-09-27",
+    "updated": "2020-04-07"
+  },
+  "ChiassoTV-Display": {
+    "stars": 0,
+    "created": "2020-02-09",
+    "updated": "2020-04-20"
+  },
+  "ChiassoTV-PWA": {
+    "stars": 0,
+    "created": "2020-06-02",
+    "updated": "2022-01-18"
+  },
+  "codebase-design-evaluation": {
+    "stars": 0,
+    "created": "2024-10-29",
+    "updated": "2024-11-04"
+  },
+  "concurrency-spin-model-checker": {
+    "stars": 0,
+    "created": "2024-04-29",
+    "updated": "2024-05-18"
+  },
+  "confidential-storm": {
+    "stars": 1,
+    "created": "2025-11-03",
+    "updated": "2026-11-22"
+  },
+  "covid-ticino": {
+    "stars": 0,
+    "created": "2023-11-19",
+    "updated": "2023-11-20"
+  },
+  "CPTMeetingRoomScheduler": {
+    "stars": 0,
+    "created": "2019-09-03",
+    "updated": "2021-06-22"
+  },
+  "design-pattern-analysis": {
+    "stars": 0,
+    "created": "2024-10-02",
+    "updated": "2024-11-04"
+  },
+  "distributed-web-crawler": {
+    "stars": 0,
+    "created": "2025-02-10",
+    "updated": "2025-08-22"
+  },
+  "dog-emotion-detection": {
+    "stars": 0,
+    "created": "2024-02-22",
+    "updated": "2024-02-22"
+  },
+  "dotfiles": {
+    "stars": 1,
+    "created": "2024-06-12",
+    "updated": "2025-12-02"
+  },
+  "DuxBack": {
+    "stars": 0,
+    "created": "2019-08-01",
+    "updated": "2019-08-01"
+  },
+  "epfl-beamer-template": {
+    "stars": 0,
+    "created": "2025-06-13",
+    "updated": "2025-06-13"
+  },
+  "FaceDetection": {
+    "stars": 2,
+    "created": "2019-06-03",
+    "updated": "2019-06-08"
+  },
+  "geographical-friendship-network": {
+    "stars": 2,
+    "created": "2023-10-27",
+    "updated": "2023-11-05"
+  },
+  "gramine-java-benchmark": {
+    "stars": 1,
+    "created": "2025-10-17",
+    "updated": "2025-11-03"
+  },
+  "ImageReader": {
+    "stars": 22,
+    "created": "2019-07-25",
+    "updated": "2023-05-01"
+  },
+  "in-house-greenhouse": {
+    "stars": 135,
+    "created": "2022-02-22",
+    "updated": "2023-10-26"
+  },
+  "it-salary-analysis": {
+    "stars": 13,
+    "created": "2022-11-23",
+    "updated": "2022-11-29"
+  },
+  "java-bytecode-analysis": {
+    "stars": 1,
+    "created": "2025-09-24",
+    "updated": "2025-09-25"
+  },
+  "latex-assignment-template": {
+    "stars": 0,
+    "created": "2024-03-18",
+    "updated": "2024-10-31"
+  },
+  "leetcode": {
+    "stars": 0,
+    "created": "2024-02-05",
+    "updated": "2026-06-22"
+  },
+  "libpcap-fuzzing": {
+    "stars": 2,
+    "created": "2025-04-14",
+    "updated": "2025-04-14"
+  },
+  "lucadibello": {
+    "stars": 0,
+    "created": "2021-08-05",
+    "updated": "2026-08-30"
+  },
+  "macos-zerotrust-lanmonitor": {
+    "stars": 0,
+    "created": "2024-02-22",
+    "updated": "2024-03-11"
+  },
+  "mandelbrot-mpi": {
+    "stars": 1,
+    "created": "2024-11-14",
+    "updated": "2024-11-14"
+  },
+  "mbp-hyprland": {
+    "stars": 0,
+    "created": "2025-12-11",
+    "updated": "2026-07-27"
+  },
+  "mbp-niri": {
+    "stars": 0,
+    "created": "2026-08-19",
+    "updated": "2026-08-21"
+  },
+  "micro-alarm-system": {
+    "stars": 1,
+    "created": "2021-12-22",
+    "updated": "2022-02-21"
+  },
+  "MindBricks": {
+    "stars": 1,
+    "created": "2026-01-22",
+    "updated": "2026-01-22"
+  },
+  "mininet-yaml": {
+    "stars": 18,
+    "created": "2024-04-02",
+    "updated": "2025-11-11"
+  },
+  "minum-refactoring": {
+    "stars": 0,
+    "created": "2024-11-22",
+    "updated": "2024-11-22"
+  },
+  "ml-framework-from-scratch": {
+    "stars": 0,
+    "created": "2024-11-28",
+    "updated": "2024-11-30"
+  },
+  "mmkp": {
+    "stars": 6,
+    "created": "2023-03-02",
+    "updated": "2023-05-20"
+  },
+  "movers-sat-problem": {
+    "stars": 0,
+    "created": "2024-05-06",
+    "updated": "2024-06-10"
+  },
+  "neovim": {
+    "stars": 0,
+    "created": "2024-03-05",
+    "updated": "2026-12-10"
+  },
+  "network-attack-detection": {
+    "stars": 14,
+    "created": "2023-03-24",
+    "updated": "2023-05-18"
+  },
+  "nextjs-customer-manager": {
+    "stars": 3,
+    "created": "2023-01-03",
+    "updated": "2023-02-03"
+  },
+  "nextjs-jwt-auth-boilerplate": {
+    "stars": 114,
+    "created": "2022-11-13",
+    "updated": "2023-10-25"
+  },
+  "nix-config": {
+    "stars": 2,
+    "created": "2025-12-05",
+    "updated": "2026-12-28"
+  },
+  "oe-java": {
+    "stars": 0,
+    "created": "2025-10-04",
+    "updated": "2025-10-10"
+  },
+  "opencode-container": {
+    "stars": 0,
+    "created": "2026-01-19",
+    "updated": "2026-01-19"
+  },
+  "openenclave-toy": {
+    "stars": 0,
+    "created": "2025-09-26",
+    "updated": "2025-10-10"
+  },
+  "p2p-chat": {
+    "stars": 0,
+    "created": "2024-10-28",
+    "updated": "2024-11-07"
+  },
+  "poc-teaclave-crash-isolate-svm": {
+    "stars": 0,
+    "created": "2025-11-14",
+    "updated": "2025-11-14"
+  },
+  "poc-teaclave-sgx-multithreading": {
+    "stars": 0,
+    "created": "2026-04-02",
+    "updated": "2026-04-20"
+  },
+  "poisson-pde-petsc": {
+    "stars": 1,
+    "created": "2025-10-10",
+    "updated": "2025-10-10"
+  },
+  "RimeSegateBot": {
+    "stars": 9,
+    "created": "2019-06-17",
+    "updated": "2023-05-22"
+  },
+  "RoadSense": {
+    "stars": 3,
+    "created": "2024-09-25",
+    "updated": "2024-12-22"
+  },
+  "rust-warmup": {
+    "stars": 0,
+    "created": "2024-11-16",
+    "updated": "2024-11-16"
+  },
+  "simple-tls": {
+    "stars": 0,
+    "created": "2024-05-25",
+    "updated": "2024-06-01"
+  },
+  "spring-graphql-keycloak-boilerplate": {
+    "stars": 1,
+    "created": "2023-03-03",
+    "updated": "2023-04-24"
+  },
+  "storm-nsc-classifier": {
+    "stars": 0,
+    "created": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "SwissJobRightNow": {
+    "stars": 10,
+    "created": "2022-03-17",
+    "updated": "2024-12-22"
+  },
+  "tcp-congestion-analysis-tool": {
+    "stars": 2,
+    "created": "2024-03-18",
+    "updated": "2024-04-13"
+  },
+  "tdx-storm": {
+    "stars": 0,
+    "created": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "teaclave-java-benchmark": {
+    "stars": 1,
+    "created": "2025-10-28",
+    "updated": "2025-11-06"
+  },
+  "tmux-fuzzing": {
+    "stars": 1,
+    "created": "2025-05-16",
+    "updated": "2025-05-16"
+  },
+  "ToiletSimulation": {
+    "stars": 0,
+    "created": "2018-12-28",
+    "updated": "2019-01-09"
+  },
+  "TorchioAntico": {
+    "stars": 0,
+    "created": "2020-09-08",
+    "updated": "2022-06-08"
+  },
+  "turing-machines": {
+    "stars": 0,
+    "created": "2024-03-25",
+    "updated": "2024-03-25"
+  },
+  "TuttiDealFinder": {
+    "stars": 0,
+    "created": "2019-03-16",
+    "updated": "2019-04-05"
+  },
+  "VehicleRegistrationPlateRecognizer": {
+    "stars": 0,
+    "created": "2019-08-11",
+    "updated": "2019-08-11"
+  },
+  "VirtualSafe": {
+    "stars": 3,
+    "created": "2019-04-22",
+    "updated": "2019-04-25"
+  },
+  "votechain": {
+    "stars": 0,
+    "created": "2024-11-25",
+    "updated": "2024-12-11"
+  },
+  "votechain-client": {
+    "stars": 0,
+    "created": "2024-11-27",
+    "updated": "2024-12-13"
+  },
+  "votechain-relay": {
+    "stars": 1,
+    "created": "2024-11-27",
+    "updated": "2024-12-17"
+  },
+  "WeaponizedPing": {
+    "stars": 3,
+    "created": "2022-05-25",
+    "updated": "2022-05-26"
+  },
+  "WeatherAdvancedForecast": {
+    "stars": 1,
+    "created": "2021-11-03",
+    "updated": "2021-11-08"
+  },
+  "wiremap-public": {
+    "stars": 0,
+    "created": "2023-06-20",
+    "updated": "2024-01-31"
+  },
+  "zerotrust-your-home": {
+    "stars": 193,
+    "created": "2023-05-24",
+    "updated": "2026-09-25"
+  }
+}

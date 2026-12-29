@@ -1,0 +1,75 @@
+---
+import { Info } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+interface Props {
+  id: string;
+  label: string;
+}
+const { id, label } = Astro.props;
+---
+
+<info-popover>
+  <Button variant="ghost" size="icon-xs" popoverTarget={id} aria-label={label} className="align-middle">
+    <Info aria-hidden />
+  </Button>
+  <div
+    id={id}
+    popover
+    class="info-card w-[min(27rem,calc(100vw-2.5rem))] rounded-lg border bg-background p-4 text-sm leading-relaxed text-foreground shadow-lg"
+  >
+    <slot />
+  </div>
+</info-popover>
+
+<style>
+  .info-card {
+    margin: auto;
+  }
+
+  /* Browsers without anchor positioning show the card in the middle of the screen. */
+  @supports (position-area: block-end) {
+    .info-card {
+      inset: auto;
+      margin: 0.375rem 1.25rem;
+      position-area: block-end span-all;
+      position-try-fallbacks: flip-block;
+    }
+  }
+</style>
+
+<script>
+  const OPEN_DELAY = 120;
+  const CLOSE_DELAY = 250;
+
+  /** The button opens the card on its own. This adds hover, and lets a click keep a hovered card open. */
+  class InfoPopover extends HTMLElement {
+    connectedCallback() {
+      const button = this.querySelector("button")!;
+      const card = this.querySelector<HTMLElement>("[popover]")!;
+      const isOpen = () => card.matches(":popover-open");
+      let pinned = false;
+      let timer: number | undefined;
+
+      this.addEventListener("pointerenter", (event) => {
+        clearTimeout(timer);
+        if (event.pointerType !== "mouse" || isOpen()) return;
+        timer = window.setTimeout(() => card.showPopover({ source: button }), OPEN_DELAY);
+      });
+      this.addEventListener("pointerleave", (event) => {
+        clearTimeout(timer);
+        if (event.pointerType !== "mouse" || pinned) return;
+        timer = window.setTimeout(() => card.hidePopover(), CLOSE_DELAY);
+      });
+      button.addEventListener("click", (event) => {
+        clearTimeout(timer);
+        if (isOpen() && !pinned) event.preventDefault();
+        pinned = true;
+      });
+      card.addEventListener("toggle", (event) => {
+        if (event.newState === "closed") pinned = false;
+      });
+    }
+  }
+  customElements.define("info-popover", InfoPopover);
+</script>

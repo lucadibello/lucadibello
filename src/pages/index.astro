@@ -1,0 +1,110 @@
+---
+import { getCollection } from "astro:content";
+import { MAIL_ADDRESS } from "astro:env/server";
+import EncodedEmail from "@/components/EncodedEmail.astro";
+import History from "@/components/History.astro";
+import Section from "@/components/Section.astro";
+import SpecTable from "@/components/SpecTable.astro";
+import { ProjectItem } from "@/components/project-item";
+import Layout from "@/layouts/Layout.astro";
+import { getProjects } from "@/lib/projects";
+import { education, research, site, thesisUrl, toolbox, work } from "@/site";
+
+const featured = (await getProjects())
+  .filter((project) => project.featured !== undefined)
+  .sort((a, b) => a.featured! - b.featured!);
+const publications = (await getCollection("publications")).sort((a, b) => b.data.year - a.data.year);
+---
+
+<Layout>
+  <div class="pt-12 pb-14 sm:pt-20 sm:pb-20">
+    <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">{site.name}</h1>
+    <p class="mt-6 max-w-[38rem] text-xl leading-relaxed sm:text-2xl sm:leading-normal">
+      I work on confidential computing and distributed systems: software you can trust even when you can’t trust the
+      machine it runs on.
+    </p>
+    <p class="mt-5 max-w-[38rem] text-muted-foreground">
+      I graduated summa cum laude from the MSc in Informatics at USI in Switzerland, with a{" "}
+      <a class="link text-foreground" href={thesisUrl}>thesis on private stream processing</a>. Alongside my studies, I
+      spent four years as a software engineer at itflow.
+    </p>
+    <ul class="mt-6 flex gap-5 font-semibold">
+      <li><a class="link" href={site.github}>GitHub</a></li>
+      <li><a class="link" href={site.linkedin}>LinkedIn</a></li>
+      {MAIL_ADDRESS && <li><a class="link" href="#contact">Email</a></li>}
+    </ul>
+  </div>
+
+  <Section title="Research interests" id="research">
+    <dl class="space-y-5">
+      {
+        research.map(({ title, body }) => (
+          <div>
+            <dt class="font-semibold">{title}</dt>
+            <dd class="mt-1">{body}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </Section>
+
+  {
+    publications.length > 0 && (
+      <Section title="Publications" id="publications">
+        <ul class="space-y-6">
+          {publications.map(({ data }) => (
+            <li>
+              <h3 class="font-semibold">{data.title}</h3>
+              <p class="mt-1">{data.authors.join(", ")}</p>
+              <p class="mt-1 text-sm text-muted-foreground">
+                {data.venue}, {data.year}
+              </p>
+              <p class="mt-1 flex gap-4 text-sm">
+                {data.pdf && <a class="link" href={data.pdf}>PDF</a>}
+                {data.doi && <a class="link" href={data.doi}>DOI</a>}
+                {data.code && <a class="link" href={data.code}>Code</a>}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+
+  <Section title="Selected projects" id="projects">
+    <ul class="space-y-7">
+      {
+        featured.map((project) => (
+          <li>
+            <ProjectItem project={project} />
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-8"><a class="link font-semibold" href="/projects/">See all projects</a></p>
+  </Section>
+
+  <Section title="Education" id="education">
+    <History entries={education} />
+  </Section>
+
+  <Section title="Work" id="work">
+    <History entries={work} />
+  </Section>
+
+  <Section title="Toolbox" id="toolbox">
+    <div class="-mt-2.5"><SpecTable rows={toolbox} /></div>
+    <p class="mt-4 text-sm text-muted-foreground">
+      Curious about my machines, editors and keyboard?{" "}
+      <a class="link text-foreground" href="/setup/">See my setup</a>
+    </p>
+  </Section>
+
+  {
+    MAIL_ADDRESS && (
+      <Section title="Contact" id="contact">
+        <EncodedEmail address={MAIL_ADDRESS} />
+      </Section>
+    )
+  }
+</Layout>

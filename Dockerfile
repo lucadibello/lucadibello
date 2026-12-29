@@ -1,27 +1,15 @@
-FROM node:20-alpine AS development-dependencies-env
-COPY . /app
+FROM docker.io/library/node:24-alpine AS build
 WORKDIR /app
-RUN npm ci
-
-FROM node:20-alpine AS production-dependencies-env
-COPY ./package.json package-lock.json /app/
-WORKDIR /app
-RUN npm ci --omit=dev
-
-FROM node:20-alpine AS build-env
-COPY . /app/
-COPY --from=development-dependencies-env /app/node_modules /app/node_modules
-WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY . .
+ARG MAIL_ADDRESS
+ARG GOOGLE_ANALYTICS_ID
 RUN npm run build
 
-FROM node:20-alpine
-# Run as a non-root user for least-privilege
-RUN addgroup -S appgroup && adduser -S appuser -G appgroup
-COPY ./package.json package-lock.json /app/
-COPY ./server.js /app/
-COPY --from=production-dependencies-env /app/node_modules /app/node_modules
-COPY --from=build-env /app/build /app/build
-RUN chown -R appuser:appgroup /app
-WORKDIR /app
+FROM docker.io/library/caddy:2-alpine
+RUN adduser -S -H appuser
+COPY Caddyfile /etc/caddy/Caddyfile
+COPY --from=build /app/dist /srv
 USER appuser
-CMD ["npm", "run", "start"]
+EXPOSE 3000
