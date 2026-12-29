@@ -1,4 +1,6 @@
 ---
+import { ChevronDown } from "lucide-react";
+
 interface Props {
   title: string;
   id: string;
@@ -6,7 +8,51 @@ interface Props {
 const { title, id } = Astro.props;
 ---
 
-<section aria-labelledby={id} class="grid gap-x-8 gap-y-5 border-t py-10 sm:grid-cols-[9.5rem_1fr] sm:py-12">
-  <h2 id={id} class="font-semibold text-primary">{title}</h2>
-  <div class="min-w-0"><slot /></div>
+<section aria-labelledby={`${id}-title`} class="border-t">
+  <details open class="section py-4 open:py-10 sm:open:py-12">
+    <summary
+      class="group flex cursor-pointer list-none items-center gap-1.5 self-start text-primary select-none [&::-webkit-details-marker]:hidden"
+    >
+      <h2 id={`${id}-title`} class="font-semibold">{title}</h2>
+      <ChevronDown
+        className="chevron size-4 shrink-0 opacity-50 transition group-hover:opacity-100 motion-reduce:transition-none"
+        aria-hidden
+      />
+    </summary>
+    {/* The id is on the content so that links to it reopen a collapsed section. */}
+    <div id={id} class="min-w-0 scroll-mt-20 pt-5 sm:scroll-mt-12 sm:pt-0"><slot /></div>
+  </details>
 </section>
+
+<style>
+  .section:not([open]) :global(.chevron) {
+    rotate: -90deg;
+  }
+
+  @media (width >= 40rem) {
+    .section {
+      display: grid;
+      grid-template-columns: 10.5rem minmax(0, 1fr);
+      column-gap: 1rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .section {
+      interpolate-size: allow-keywords;
+      transition: padding-block 200ms ease-out;
+    }
+
+    .section::details-content {
+      block-size: 0;
+      overflow-y: clip;
+      transition:
+        block-size 200ms ease-out,
+        content-visibility 200ms allow-discrete;
+    }
+
+    .section[open]::details-content {
+      block-size: auto;
+    }
+  }
+</style>

@@ -58,6 +58,28 @@ test("project descriptions link each technology once", async ({ page }) => {
   await expect(project.getByRole("link")).toHaveText(["Gramine Java Benchmark", "Intel SGX", "Gramine"]);
 });
 
+test("sections collapse to their title and reopen", async ({ page }) => {
+  await page.goto("/");
+  const section = page.getByRole("region", { name: "Contact" });
+  const title = section.getByRole("heading", { name: "Contact" });
+  const content = section.getByText("This is my email address");
+  await expect(content).toBeVisible();
+
+  await title.click();
+  await expect(content).toBeHidden();
+  await expect(title).toBeVisible();
+  expect((await section.boundingBox())!.height).toBeLessThan(80);
+  const { violations } = await new AxeBuilder({ page }).analyze();
+  expect(violations.map((v) => v.id)).toEqual([]);
+
+  await page.getByRole("link", { name: "Email", exact: true }).click();
+  await expect(content).toBeVisible();
+
+  await section.locator("summary").focus();
+  await page.keyboard.press("Enter");
+  await expect(content).toBeHidden();
+});
+
 test("projects show when they were created and updated", async ({ page }) => {
   for (const path of ["/", "/projects/"]) {
     await page.goto(path);
